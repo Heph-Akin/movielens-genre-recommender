@@ -1,0 +1,8 @@
+model,rmse
+Mean rating only,1.06120181029262
+Movie + user effects,0.863168809329707
++ movie age at rating,0.862767570438149
++ each user's genre taste,0.842975763965156
++ each user's rating habits,0.832659794126703
+"2022 model, leak removed",0.878450419120151
+"2022 model as written (leaks, not valid)",0.844573230159502
